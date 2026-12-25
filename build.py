@@ -35,6 +35,7 @@ def main():
     with zipfile.ZipFile(DIST / "big-crew.zip", "w", zipfile.ZIP_DEFLATED) as z:
         z.write(dll, "big-crew/big-crew.dll")
         z.write(ROOT / "src/config.ini", "big-crew/config.ini")
+        z.write(ROOT / "src/mod.ini", "big-crew/mod.ini")
         z.write(ROOT / "LICENSE", "big-crew/LICENSE.txt")
     print("Built", DIST / "big-crew.zip")
 

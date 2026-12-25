@@ -15,7 +15,7 @@ Play [Dirt Town](https://store.steampowered.com/app/5275590/Dirt_Town/) co-op wi
 
 1. Install Mod Loader with `ModLoaderSetup.exe`.
 2. Unzip `big-crew.zip` into the game's `mods` folder. You should end up with `mods\big-crew\big-crew.dll`.
-3. Start the game and open `mods\mod-loader.log`. It should say `big-crew: active`.
+3. Start the game and open `mods\mod-loader.log`. It should say `big-crew 0.1.1: active`. The Mods tab of Mod Loader 0.6.0 or newer shows it too.
 4. Host and invite as usual.
 
 Back up your saves before the first session with more than 4 players.
