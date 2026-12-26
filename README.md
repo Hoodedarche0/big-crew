@@ -2,7 +2,7 @@
 
 Play [Dirt Town](https://store.steampowered.com/app/5275590/Dirt_Town/) co-op with up to **8 players** instead of 4.
 
-> **Early test build.** The mod passes automated checks against the real game file. A live session with more than 4 players has not been confirmed yet.
+> **Early test build.** Confirmed in a real session with **5 players**, all with the mod installed. 6 to 8 players have not been tried yet.
 
 | | |
 | --- | --- |
@@ -16,7 +16,7 @@ Play [Dirt Town](https://store.steampowered.com/app/5275590/Dirt_Town/) co-op wi
 1. Install Mod Loader with `ModLoaderSetup.exe`.
 2. Unzip `big-crew.zip` into the game's `mods` folder. You should end up with `mods\big-crew\big-crew.dll`.
 3. Start the game and open `mods\mod-loader.log`. It should say `big-crew 0.1.1: active`. The Mods tab of Mod Loader 0.6.0 or newer shows it too.
-4. Host and invite as usual.
+4. Host as usual. Friends join through Steam's normal **Join Game**.
 
 Back up your saves before the first session with more than 4 players.
 
@@ -34,7 +34,7 @@ Back up your saves before the first session with more than 4 players.
 
 ## Help test it
 
-These still need a real session: players 5 to 8 joining, driving and digging, someone leaving and rejoining, and saving with a full crew then loading with fewer people. When you report a problem, include `mod-loader.log`, how many people were in, and who was hosting.
+These still need a real session: players 6 to 8 joining, a long session with 5 or more, someone leaving and rejoining, and saving with a full crew then loading with fewer people. When you report a problem, include `mod-loader.log`, how many people were in, and who was hosting.
 
 ## How it works
 
