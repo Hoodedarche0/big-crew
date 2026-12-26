@@ -1,4 +1,4 @@
-// Mod Loader SDK for Dirt Town. One header, plain C ABI. MIT licensed.
+// SDK for Backhoe, a mod loader for Dirt Town. One header, plain C ABI. MIT licensed.
 //
 // A mod is a 64-bit DLL at  <game>\mods\<name>\<name>.dll  that exports:
 //
@@ -10,7 +10,7 @@
 #pragma once
 #include <stdint.h>
 
-#define MOD_LOADER_ABI 1
+#define MOD_LOADER_ABI 2   // 1: loader 0.2.0   2: 0.7.0, adds HookCall
 #define MOD_LOADER_MAX_PATCH 32
 
 #ifdef __cplusplus
@@ -42,6 +42,15 @@ typedef struct ModLoaderApi {
     // Reads  key = value  from the [settings] section of mods\<mod>\config.ini,
     // limited to low..high. Returns fallback if the key is missing.
     int (*ConfigInt)(const char* mod, const char* key, int fallback, int low, int high);
+
+    // ---- abi 2. Check api->abi >= 2 before using anything below.
+
+    // Sends one call in the game's code to your function instead. call_rva is the address of a
+    // 5-byte call (E8) and target_rva the game function it calls now. *original receives that
+    // function, so yours can still run it. Your function must take and return exactly what the
+    // game's does. Returns 1 on success. Fails, changing nothing, if the call is not there, goes
+    // somewhere else, or was already taken by another mod.
+    int (*HookCall)(const char* mod, uint32_t call_rva, uint32_t target_rva, void* function, void** original);
 } ModLoaderApi;
 
 #ifdef __cplusplus

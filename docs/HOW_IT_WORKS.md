@@ -25,9 +25,8 @@ The other four changes only correct the "4" in the matching messages.
 
 ## Still to confirm in a live session
 
-- A fifth, sixth, seventh and eighth player joining, moving, driving and digging
-- A player leaving and someone else taking the place
-- Names, colours and the player list on screen for players 5 to 8
+- A sixth, seventh and eighth player joining, moving, driving and digging. A fifth works, and can leave and rejoin
+- Names, colours and the player list on screen for players 6 to 8
 - Saving with 8 players, then loading with fewer
 - Host upload and frame rate with everyone digging
 
