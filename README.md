@@ -16,13 +16,13 @@ Play [Dirt Town](https://store.steampowered.com/app/5275590/Dirt_Town/) co-op wi
 ## Install
 
 1. Install [Backhoe](https://github.com/Hoodedarche0/Backhoe/releases/latest).
-2. Download [`big-crew.zip`](https://github.com/Hoodedarche0/big-crew/releases/latest) and unzip it into the game's `mods` folder. You should end up with `mods\big-crew\big-crew.dll`.
-3. Start the game and open `mods\mod-loader.log`. It should say `big-crew 0.1.2: active`. The Mods tab in Backhoe shows it too.
+2. Download [`big-crew.zip`](https://github.com/Hoodedarche0/big-crew/releases/latest). Do not unzip it.
+3. Close the game, open Backhoe, and drop the zip on the window.
 4. Host as usual. Friends join through Steam's normal **Join Game**.
 
 Back up your saves before the first session with more than 4 players.
 
-**Change the limit:** edit `max_players` (4 to 8) in `mods\big-crew\config.ini`, then restart. Only the host's setting matters.
+**Change the limit:** click **Settings** on Big Crew in Backhoe, and pick 4 to 8. Only the host's setting matters.
 **Remove it:** delete the `mods\big-crew` folder.
 
 ## Good to know
