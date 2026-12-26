@@ -10,7 +10,7 @@ Play [Dirt Town](https://store.steampowered.com/app/5275590/Dirt_Town/) co-op wi
 | --- | --- |
 | Game build | `8bc760ee0dcf` (public, December 20 2026, Steam 27535554) |
 | Windows | 10 or 11, 64-bit |
-| Needs | [Backhoe](https://github.com/Hoodedarche0/Backhoe), a free mod loader |
+| Needs | [Backhoe](https://github.com/Hoodedarche0/Backhoe), a free mod manager |
 | Who installs it | **Everyone in the session**, host and guests |
 
 ## Install
